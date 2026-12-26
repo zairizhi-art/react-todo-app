@@ -1,0 +1,71 @@
+/* ==========================================================================
+   Modern Reset CSS
+   ========================================================================== */
+
+/* 1. すべての要素でボックスサイズを border-box に統一（余白を含めた計算にする） */
+*, ::before, ::after {
+  box-sizing: border-box;
+}
+
+/* 2. デフォルトの余白（マージン、パディング）をすべてゼロにする */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+/* 3. HTMLとBODYの基本設定 */
+html {
+  -webkit-text-size-adjust: 100%; /* iOSの文字サイズ自動調整を防止 */
+  font-family: sans-serif;         /* デフォルトのフォント環境 */
+}
+
+body {
+  line-height: 1.5;               /* 行間を読みやすく設定 */
+  -webkit-font-smoothing: antialiased; /* macOS/iOSでのフォントを滑らかに */
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 4. メディア要素（画像や動画）が親要素からはみ出るのを防ぐ */
+img, svg, video, canvas, audio, picture {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* 5. フォーム要素のブラウザ固有スタイルをリセット */
+input, button, textarea, select {
+  font: inherit;                  /* 親要素のフォントを継承 */
+  color: inherit;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  appearance: none;               /* ブラウザ固有の見た目を解除 */
+  -webkit-appearance: none;
+}
+
+/* ボタンのクリック領域とカーソル設定 */
+button, select, [type="button"], [type="submit"] {
+  cursor: pointer;
+}
+
+/* テキストエリアの縦方向のみのサイズ調整 */
+textarea {
+  resize: vertical;
+}
+
+/* 6. リンクのアンダーラインと色をリセット */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* 7. リストの箇条書きマーク（ドット）を消す */
+ol, ul, li {
+  list-style: none;
+}
+
+/* 8. テーブルの枠線を結合 */
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
