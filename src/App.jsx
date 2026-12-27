@@ -1,6 +1,6 @@
 
 import './styles/App.css'
-import TodoApp from './components/todo/ToDoApp'
+import TodoApp from './components/todo/TodoApp'
 
 function App() {
 

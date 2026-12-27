@@ -1,15 +1,16 @@
 import TodoItem from "./TodoItem";
 
-export default function TodoList({todos, onDelete, onStatusChange}) {
+export default function TodoList({ todos, onDelete, onStatusChange, onEdit }) {
     return (
-        <ul>
+        <ul className="todo-list-container">
             {todos.map(todo => (
-                <TodoItem 
-                key={todo.id} 
-                todo={todo} 
-                onDelete={onDelete}
-                onStatusChange={onStatusChange}
-                 />
+                <TodoItem
+                    key={todo.id}
+                    todo={todo}
+                    onDelete={onDelete}
+                    onStatusChange={onStatusChange}
+                    onEdit={onEdit}
+                />
             ))}
         </ul>
     )
